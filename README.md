@@ -6,6 +6,12 @@ English | [中文](#)
 
 - 源码仓库：https://github.com/chenjiajungithub/easyeda-GitSnapshot
 
+## 插件展示
+
+![运行截图](./images/show1.png)
+![运行截图](./images/show2.png)
+![运行截图](./images/show3.png)
+
 ## 功能特性
 
 - 一键创建**整工程快照**：无需逐页切换，自动遍历当前工程的所有原理图页与 PCB，逐个保存其内容。
