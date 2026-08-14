@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-test/
+coverage/
+build/
+debug.log
+.eslintcache
+*.tsbuildinfo
+.DS_Store

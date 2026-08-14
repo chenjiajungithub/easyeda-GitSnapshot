@@ -1,0 +1,76 @@
+{
+	"name": "easyeda-git",
+	"uuid": "269ef67d530049d084adcda21113ad36",
+	"displayName": "Git 快照",
+	"description": "GitSnapshot —— 基于官方 Pro API SDK 的工程版本快照管理扩展，支持创建/比对快照、git 提交与推送。",
+	"version": "1.0.0",
+	"publisher": "jlc-chen",
+	"engines": {
+		"eda": "^3.2.0"
+	},
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/chenjiajungithub/easyeda-GitSnapshot"
+	},
+	"categories": "Other",
+	"keywords": [
+		"Tool",
+		"Version",
+		"Snapshot",
+		"Git"
+	],
+	"images": {
+		"logo": "./images/logo.png"
+	},
+	"homepage": "https://github.com/chenjiajungithub/easyeda-GitSnapshot",
+	"bugs": "https://github.com/chenjiajungithub/easyeda-GitSnapshot/issues",
+	"activationEvents": {},
+	"entry": "./dist/index",
+	"dependentExtensions": {},
+	"permissions": [
+		"工程设计图 > 文件导出",
+		"工程管理 > 下载工程"
+	],
+	"headerMenus": {
+		"home": [
+			{
+				"id": "easyeda-git-home",
+				"title": "Git 快照",
+				"menuItems": [
+					{
+						"id": "easyeda-git-open-version-manager",
+						"title": "打开 Git 快照",
+						"registerFn": "openVersionManager"
+					}
+				]
+			}
+		],
+		"sch": [
+			{
+				"id": "easyeda-git-sch",
+				"title": "Git 快照",
+				"menuItems": [
+					{
+						"id": "easyeda-git-open-version-manager-sch",
+						"title": "打开 Git 快照",
+						"registerFn": "openVersionManager"
+					}
+				]
+			}
+		],
+		"pcb": [
+			{
+				"id": "easyeda-git-pcb",
+				"title": "Git 快照",
+				"menuItems": [
+					{
+						"id": "easyeda-git-open-version-manager-pcb",
+						"title": "打开 Git 快照",
+						"registerFn": "openVersionManager"
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,55 @@
+{
+	"name": "easyeda-git",
+	"type": "module",
+	"version": "1.0.0",
+	"description": "GitSnapshot —— 嘉立创 EDA Pro 工程版本快照管理扩展（Git 快照）。",
+	"author": "jlc-chen",
+	"license": "Apache-2.0",
+	"homepage": "https://github.com/chenjiajungithub/easyeda-GitSnapshot",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/chenjiajungithub/easyeda-GitSnapshot"
+	},
+	"engines": {
+		"node": ">=20.17.0"
+	},
+	"scripts": {
+		"compile": "rimraf ./dist/ && npm run build:iframe && ts-node ./config/esbuild.prod.ts",
+		"build:iframe": "npm --prefix iframe run build",
+		"build:test": "ts-node ./config/esbuild.test.ts",
+		"test:verify": "node src/test/verify-iframe-bundle.mjs && node src/test/git-flow-verify.mjs && node src/test/eda-sandbox-verify.mjs",
+		"test": "node --experimental-transform-types src/test/eda-create-snapshot-verify.mjs && npm run test:verify",
+		"package": "node build/package.mjs",
+		"pack": "npm run package",
+		"lint": "eslint",
+		"fix": "eslint --fix"
+	},
+	"dependencies": {
+		"@isomorphic-git/lightning-fs": "^4.7.0",
+		"isomorphic-git": "^1.41.3",
+		"memfs": "^4.15.4"
+	},
+	"devDependencies": {
+		"@antfu/eslint-config": "^5.4.1",
+		"@jlceda/pro-api-types": "^0.4.1",
+		"@types/fs-extra": "^11.0.4",
+		"@types/path-browserify": "^1.0.3",
+		"@types/react": "^19.2.18",
+		"@types/ws": "^8.5.13",
+		"buffer": "^6.0.3",
+		"esbuild": "^0.24.2",
+		"eslint": "^9.37.0",
+		"events": "^3.3.0",
+		"fs-extra": "^11.3.0",
+		"ignore": "^7.0.3",
+		"jszip": "^3.10.1",
+		"lint-staged": "^16.2.3",
+		"path-browserify": "^1.0.1",
+		"rimraf": "^6.0.1",
+		"simple-git-hooks": "^2.13.1",
+		"stream-browserify": "^3.0.0",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.7.3",
+		"ws": "^8.18.0"
+	}
+}
