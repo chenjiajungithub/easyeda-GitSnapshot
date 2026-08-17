@@ -4,7 +4,7 @@
 	"displayName": "Git 快照",
 	"description": "GitSnapshot —— 基于官方 Pro API SDK 的工程版本快照管理扩展，支持创建/比对快照、git 提交与推送。",
 	"version": "1.0.0",
-	"publisher": "jlc-chen",
+	"publisher": "chen",
 	"engines": {
 		"eda": "^3.2.0"
 	},

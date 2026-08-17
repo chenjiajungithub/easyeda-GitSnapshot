@@ -3,7 +3,7 @@
 	"type": "module",
 	"version": "1.0.0",
 	"description": "GitSnapshot —— 嘉立创 EDA Pro 工程版本快照管理扩展（Git 快照）。",
-	"author": "jlc-chen",
+	"author": "chen",
 	"license": "Apache-2.0",
 	"homepage": "https://github.com/chenjiajungithub/easyeda-GitSnapshot",
 	"repository": {
